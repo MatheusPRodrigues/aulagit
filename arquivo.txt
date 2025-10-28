@@ -1,5 +1,6 @@
 teste de arquivo git
 adicionei a segunda linha
-adicionei a terceira linha
 
+adicionei a terceira linha
+AQUI FOI NA MASTER
 adicionei a linha na branch2
